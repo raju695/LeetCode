@@ -6,17 +6,16 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 23 | 16 | 6 | 1 |
+| 24 | 17 | 6 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 20 |
+| 1 days | 7 days | 21 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-25 | 1 |
 | 2026-09-26 | 1 |
 | 2026-09-27 | 1 |
 | 2026-09-28 | 1 |
@@ -30,30 +29,32 @@ My LeetCode DSA and SQL practice solutions
 | 2026-10-09 | 1 |
 | 2026-11-25 | 4 |
 | 2026-11-30 | 1 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 13 | 57% |
-| Bracket Sequences | 9 | 39% |
-| Stack | 8 | 35% |
-| Array | 5 | 22% |
+| String | 13 | 54% |
+| Bracket Sequences | 9 | 38% |
+| Stack | 8 | 33% |
+| Array | 6 | 25% |
 | Database | 4 | 17% |
 | Dynamic Programming | 4 | 17% |
 | Hash Table | 3 | 13% |
-| Math | 2 | 9% |
-| Two Pointers | 2 | 9% |
+| Math | 2 | 8% |
+| Two Pointers | 2 | 8% |
 | Backtracking | 1 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 6 |
+| [Array](Topics/array/) | 7 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 9 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Counting](Topics/counting/) | 1 |
