@@ -6,7 +6,7 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 24 | 17 | 6 | 1 |
+| 25 | 18 | 6 | 1 |
 
 ## Activity
 
@@ -29,22 +29,22 @@ My LeetCode DSA and SQL practice solutions
 | 2026-10-09 | 1 |
 | 2026-11-25 | 4 |
 | 2026-11-30 | 1 |
-| 2026-12-03 | 1 |
+| 2026-12-03 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 13 | 54% |
-| Bracket Sequences | 9 | 38% |
-| Stack | 8 | 33% |
-| Array | 6 | 25% |
-| Database | 4 | 17% |
-| Dynamic Programming | 4 | 17% |
-| Hash Table | 3 | 13% |
+| String | 13 | 52% |
+| Bracket Sequences | 9 | 36% |
+| Stack | 8 | 32% |
+| Array | 6 | 24% |
+| Database | 4 | 16% |
+| Dynamic Programming | 4 | 16% |
+| Hash Table | 3 | 12% |
+| Bit Manipulation | 2 | 8% |
 | Math | 2 | 8% |
 | Two Pointers | 2 | 8% |
-| Backtracking | 1 | 4% |
 
 ## Topics
 
@@ -54,12 +54,13 @@ My LeetCode DSA and SQL practice solutions
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 9 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Database](Topics/database/) | 5 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 4 |
