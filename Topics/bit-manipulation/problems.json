@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-03T04:37:34.121Z",
+  "updatedAt": "2026-12-03T05:18:34.343Z",
   "problems": [
     {
       "frontendId": "136",
@@ -24,6 +24,26 @@
           "path": "0136-single-number/0136-single-number.java",
           "sha": "a8c3f0c3db9f211a2b2c6ac4a6c984b1e8ee6f9d",
           "lastSyncedAt": "2026-12-03T04:37:34.121Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "problemName": "0191-number-of-1-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+      "folderPath": "0191-number-of-1-bits/",
+      "readmePath": "0191-number-of-1-bits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0191-number-of-1-bits.java",
+          "path": "0191-number-of-1-bits/0191-number-of-1-bits.java",
+          "sha": "0c831d166d73e811cc323a04b004f4c5781eb6cb",
+          "lastSyncedAt": "2026-12-03T05:18:34.343Z"
         }
       ]
     }
