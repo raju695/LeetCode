@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-27T09:45:29.047Z",
+  "updatedAt": "2026-12-03T04:37:34.121Z",
   "problems": [
     {
       "frontendId": "14",
@@ -64,6 +64,26 @@
           "path": "0027-remove-element/0027-remove-element.java",
           "sha": "303653b5e775bd496559e53b46bf71d6f009cf43",
           "lastSyncedAt": "2026-11-27T09:43:04.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "0136-single-number/",
+      "readmePath": "0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0136-single-number.java",
+          "path": "0136-single-number/0136-single-number.java",
+          "sha": "a8c3f0c3db9f211a2b2c6ac4a6c984b1e8ee6f9d",
+          "lastSyncedAt": "2026-12-03T04:37:34.121Z"
         }
       ]
     },
