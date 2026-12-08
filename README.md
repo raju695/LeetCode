@@ -81,6 +81,7 @@ My LeetCode DSA and SQL practice solutions
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0509-fibonacci-number](https://github.com/raju695/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -99,6 +100,7 @@ My LeetCode DSA and SQL practice solutions
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0136-single-number](https://github.com/raju695/LeetCode/tree/main/0136-single-number/) | Easy |
+| [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -107,6 +109,7 @@ My LeetCode DSA and SQL practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
+| [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
