@@ -6,17 +6,16 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 27 | 18 | 8 | 1 |
+| 28 | 19 | 8 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 22 |
+| 2 days | 7 days | 23 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-27 | 1 |
 | 2026-09-28 | 1 |
 | 2026-09-29 | 1 |
 | 2026-09-30 | 1 |
@@ -30,20 +29,21 @@ My LeetCode DSA and SQL practice solutions
 | 2026-11-30 | 1 |
 | 2026-12-03 | 2 |
 | 2026-12-08 | 2 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 13 | 48% |
-| Bracket Sequences | 9 | 33% |
-| Array | 8 | 30% |
-| Stack | 8 | 30% |
-| Database | 4 | 15% |
-| Dynamic Programming | 4 | 15% |
-| Two Pointers | 4 | 15% |
+| String | 13 | 46% |
+| Bracket Sequences | 9 | 32% |
+| Array | 8 | 29% |
+| Stack | 8 | 29% |
+| Database | 4 | 14% |
+| Dynamic Programming | 4 | 14% |
+| Math | 4 | 14% |
+| Two Pointers | 4 | 14% |
 | Hash Table | 3 | 11% |
-| Math | 3 | 11% |
 | Bit Manipulation | 2 | 7% |
 
 ## Topics
@@ -64,7 +64,7 @@ My LeetCode DSA and SQL practice solutions
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 4 |
-| [Math](Topics/math/) | 3 |
+| [Math](Topics/math/) | 4 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
