@@ -100,6 +100,7 @@ My LeetCode DSA and SQL practice solutions
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0136-single-number](https://github.com/raju695/LeetCode/tree/main/0136-single-number/) | Easy |
+| [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/raju695/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 ## Bit Manipulation
@@ -116,4 +117,24 @@ My LeetCode DSA and SQL practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
