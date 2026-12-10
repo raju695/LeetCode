@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-27T09:45:29.047Z",
+  "updatedAt": "2026-12-10T04:50:33.658Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "0169-majority-element/0169-majority-element.java",
+          "sha": "4d388f3b48b3742068f300db4d2fa72b87868d7b",
+          "lastSyncedAt": "2026-12-10T04:50:33.658Z"
+        }
+      ]
+    },
     {
       "frontendId": "219",
       "title": "Contains Duplicate II",
