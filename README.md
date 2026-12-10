@@ -105,6 +105,7 @@ My LeetCode DSA and SQL practice solutions
 | [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/raju695/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/raju695/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -115,6 +116,7 @@ My LeetCode DSA and SQL practice solutions
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/raju695/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/raju695/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -131,6 +133,7 @@ My LeetCode DSA and SQL practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/raju695/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
