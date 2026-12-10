@@ -17,5 +17,22 @@ class Solution {
         for(int i = 0; i < nums.length; i++) {
             System.out.print(nums[i] + " ");
         }
+
+
+//2nd method but requires More Space
+//         int k=0;
+//         int res[]=new int[nums.length];
+//         for(int i=0;i<nums.length;i++)
+// 	{
+// 	if(nums[i]!=0)
+// 		{
+// 		res[k++]=nums[i];
+// 		}
+// 	}
+//     for(int i=0;i<nums.length;i++)
+//     {
+//  nums[i]=res[i];
+//     }
+// }
     }
-}
+    }
