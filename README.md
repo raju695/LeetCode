@@ -6,7 +6,7 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 29 | 20 | 8 | 1 |
+| 30 | 21 | 8 | 1 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ My LeetCode DSA and SQL practice solutions
 | 2026-12-03 | 2 |
 | 2026-12-08 | 2 |
 | 2026-12-09 | 1 |
-| 2026-12-10 | 1 |
+| 2026-12-10 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 13 | 45% |
-| Array | 9 | 31% |
-| Bracket Sequences | 9 | 31% |
-| Stack | 8 | 28% |
-| Two Pointers | 5 | 17% |
-| Database | 4 | 14% |
-| Dynamic Programming | 4 | 14% |
-| Math | 4 | 14% |
+| String | 13 | 43% |
+| Array | 10 | 33% |
+| Bracket Sequences | 9 | 30% |
+| Stack | 8 | 27% |
+| Two Pointers | 6 | 20% |
+| Database | 4 | 13% |
+| Dynamic Programming | 4 | 13% |
+| Math | 4 | 13% |
 | Hash Table | 3 | 10% |
 | Bit Manipulation | 2 | 7% |
 
@@ -50,7 +50,7 @@ My LeetCode DSA and SQL practice solutions
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 11 |
+| [Array](Topics/array/) | 12 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -70,12 +70,12 @@ My LeetCode DSA and SQL practice solutions
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 1 |
+| [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 8 |
 | [String](Topics/string/) | 13 |
 | [Tree](Topics/tree/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 5 |
+| [Two Pointers](Topics/two-pointers/) | 6 |
 <!---LeetHub Summary End-->
 
 <!---LeetCode Topics Start-->
