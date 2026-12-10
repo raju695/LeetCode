@@ -101,6 +101,7 @@ My LeetCode DSA and SQL practice solutions
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0136-single-number](https://github.com/raju695/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
+| [0283-move-zeroes](https://github.com/raju695/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,6 +111,7 @@ My LeetCode DSA and SQL practice solutions
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
+| [0283-move-zeroes](https://github.com/raju695/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
