@@ -1,4 +1,5 @@
- import java.util.Stack;
+
+import java.util.Stack;
 
 class Solution {
     public boolean isValid(String s) {
@@ -9,26 +10,28 @@ class Solution {
 
             char ch = s.charAt(i);
 
+            // Opening brackets
             if (ch == '(' || ch == '{' || ch == '[') {
                 stack.push(ch);
-            } 
+            }
+
             else {
 
+                // No opening bracket available
                 if (stack.isEmpty()) {
                     return false;
                 }
 
-                char top = stack.pop();
+                char top = stack.peek();
 
-                if (ch == ')' && top != '(') {
-                    return false;
+                // Check matching brackets
+                if ((ch == ')' && top == '(') ||
+                    (ch == '}' && top == '{') ||
+                    (ch == ']' && top == '[')) {
+
+                    stack.pop();
                 }
-
-                if (ch == '}' && top != '{') {
-                    return false;
-                }
-
-                if (ch == ']' && top != '[') {
+                else {
                     return false;
                 }
             }
