@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T05:01:47.010Z",
+  "updatedAt": "2026-12-13T06:20:16.820Z",
   "problems": [
     {
       "frontendId": "169",
@@ -64,6 +64,26 @@
           "path": "0383-ransom-note/0383-ransom-note.java",
           "sha": "304382ca9cc9239545dbf743a958a838cfa3b9cc",
           "lastSyncedAt": "2026-11-27T09:45:09.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "442",
+      "title": "Find All Duplicates in an Array",
+      "slug": "find-all-duplicates-in-an-array",
+      "problemName": "0442-find-all-duplicates-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+      "folderPath": "0442-find-all-duplicates-in-an-array/",
+      "readmePath": "0442-find-all-duplicates-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0442-find-all-duplicates-in-an-array.java",
+          "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java",
+          "sha": "c675113817102b50c67f865efc4de1a0a4aa9476",
+          "lastSyncedAt": "2026-12-13T06:20:16.820Z"
         }
       ]
     },
