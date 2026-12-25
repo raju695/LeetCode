@@ -87,6 +87,7 @@ My LeetCode DSA and SQL practice solutions
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0509-fibonacci-number](https://github.com/raju695/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
+| [2469-convert-the-temperature](https://github.com/raju695/LeetCode/tree/main/2469-convert-the-temperature/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
