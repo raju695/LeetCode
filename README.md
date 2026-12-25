@@ -164,6 +164,7 @@ My LeetCode DSA and SQL practice solutions
 | [0197-rising-temperature](https://github.com/raju695/LeetCode/tree/main/0197-rising-temperature/) | Easy |
 | [0620-not-boring-movies](https://github.com/raju695/LeetCode/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/raju695/LeetCode/tree/main/1068-product-sales-analysis-i/) | Easy |
+| [1075-project-employees-i](https://github.com/raju695/LeetCode/tree/main/1075-project-employees-i/) | Easy |
 | [1251-average-selling-price](https://github.com/raju695/LeetCode/tree/main/1251-average-selling-price/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/raju695/LeetCode/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/raju695/LeetCode/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
