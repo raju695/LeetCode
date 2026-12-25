@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-25T06:32:20.180Z",
+  "updatedAt": "2026-12-25T07:35:17.365Z",
   "problems": [
     {
       "frontendId": "9",
@@ -44,6 +44,26 @@
           "path": "0189-rotate-array/0189-rotate-array.java",
           "sha": "79f7be88d701e64ea2a0ccf04c03c0da8b83685b",
           "lastSyncedAt": "2026-12-08T05:47:34.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "problemName": "0319-bulb-switcher",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+      "folderPath": "0319-bulb-switcher/",
+      "readmePath": "0319-bulb-switcher/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0319-bulb-switcher.java",
+          "path": "0319-bulb-switcher/0319-bulb-switcher.java",
+          "sha": "dc8892c4ca8b4226187aeba52d7c145517b9e4ba",
+          "lastSyncedAt": "2026-12-25T07:35:17.365Z"
         }
       ]
     },
