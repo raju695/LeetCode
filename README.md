@@ -6,7 +6,7 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 34 | 22 | 11 | 1 |
+| 35 | 22 | 12 | 1 |
 
 ## Activity
 
@@ -29,21 +29,21 @@ My LeetCode DSA and SQL practice solutions
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
-| 2026-12-25 | 1 |
+| 2026-12-25 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 13 | 38% |
-| String | 13 | 38% |
+| Array | 13 | 37% |
+| String | 13 | 37% |
 | Bracket Sequences | 9 | 26% |
-| Stack | 8 | 24% |
-| Two Pointers | 7 | 21% |
-| Dynamic Programming | 5 | 15% |
-| Math | 5 | 15% |
-| Database | 4 | 12% |
-| Hash Table | 4 | 12% |
+| Stack | 8 | 23% |
+| Two Pointers | 7 | 20% |
+| Math | 6 | 17% |
+| Dynamic Programming | 5 | 14% |
+| Database | 4 | 11% |
+| Hash Table | 4 | 11% |
 | Sorting | 3 | 9% |
 
 ## Topics
@@ -57,6 +57,7 @@ My LeetCode DSA and SQL practice solutions
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 9 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
@@ -66,7 +67,7 @@ My LeetCode DSA and SQL practice solutions
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 6 |
-| [Math](Topics/math/) | 5 |
+| [Math](Topics/math/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
