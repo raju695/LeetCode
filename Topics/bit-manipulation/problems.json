@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-03T05:24:06.559Z",
+  "updatedAt": "2026-12-26T15:21:57.526Z",
   "problems": [
     {
       "frontendId": "136",
@@ -44,6 +44,26 @@
           "path": "0191-number-of-1-bits/0191-number-of-1-bits.java",
           "sha": "0c831d166d73e811cc323a04b004f4c5781eb6cb",
           "lastSyncedAt": "2026-12-03T05:24:06.559Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0645-set-mismatch.java",
+          "path": "0645-set-mismatch/0645-set-mismatch.java",
+          "sha": "605b525dcccb3877891eee2c2b2bf23438108e5d",
+          "lastSyncedAt": "2026-12-26T15:21:57.526Z"
         }
       ]
     }
