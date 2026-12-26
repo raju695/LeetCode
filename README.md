@@ -6,17 +6,16 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 24 | 12 | 1 |
+| 38 | 25 | 12 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 28 |
+| 2 days | 7 days | 29 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-04 | 1 |
 | 2026-10-05 | 1 |
 | 2026-10-08 | 1 |
 | 2026-10-09 | 1 |
@@ -30,31 +29,32 @@ My LeetCode DSA and SQL practice solutions
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-25 | 4 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 13 | 35% |
-| String | 13 | 35% |
+| Array | 14 | 37% |
+| String | 13 | 34% |
 | Bracket Sequences | 9 | 24% |
-| Stack | 8 | 22% |
-| Two Pointers | 7 | 19% |
+| Stack | 8 | 21% |
+| Two Pointers | 7 | 18% |
 | Database | 6 | 16% |
 | Math | 6 | 16% |
-| Dynamic Programming | 5 | 14% |
-| Hash Table | 4 | 11% |
-| Sorting | 3 | 8% |
+| Dynamic Programming | 5 | 13% |
+| Hash Table | 5 | 13% |
+| Sorting | 4 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
+| [Array](Topics/array/) | 16 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 9 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
@@ -66,14 +66,14 @@ My LeetCode DSA and SQL practice solutions
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 6 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Math](Topics/math/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 4 |
+| [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 8 |
 | [String](Topics/string/) | 13 |
 | [Tree](Topics/tree/) | 1 |
