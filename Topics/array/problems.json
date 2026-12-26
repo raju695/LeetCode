@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T06:20:16.820Z",
+  "updatedAt": "2026-12-26T15:21:57.526Z",
   "problems": [
     {
       "frontendId": "11",
@@ -244,6 +244,26 @@
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java",
           "sha": "c675113817102b50c67f865efc4de1a0a4aa9476",
           "lastSyncedAt": "2026-12-13T06:20:16.820Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0645-set-mismatch.java",
+          "path": "0645-set-mismatch/0645-set-mismatch.java",
+          "sha": "605b525dcccb3877891eee2c2b2bf23438108e5d",
+          "lastSyncedAt": "2026-12-26T15:21:57.526Z"
         }
       ]
     },
