@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T15:21:57.526Z",
+  "updatedAt": "2026-12-27T08:58:27.696Z",
   "problems": [
     {
       "frontendId": "11",
@@ -264,6 +264,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.java",
           "sha": "605b525dcccb3877891eee2c2b2bf23438108e5d",
           "lastSyncedAt": "2026-12-26T15:21:57.526Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "766",
+      "title": "Toeplitz Matrix",
+      "slug": "toeplitz-matrix",
+      "problemName": "0766-toeplitz-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toeplitz-matrix/",
+      "folderPath": "0766-toeplitz-matrix/",
+      "readmePath": "0766-toeplitz-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0766-toeplitz-matrix.java",
+          "path": "0766-toeplitz-matrix/0766-toeplitz-matrix.java",
+          "sha": "fa5cacb6d4e2cd903a78bd6fead012d65a63822c",
+          "lastSyncedAt": "2026-12-27T08:58:27.696Z"
         }
       ]
     },
