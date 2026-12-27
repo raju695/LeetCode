@@ -110,6 +110,7 @@ My LeetCode DSA and SQL practice solutions
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/raju695/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0645-set-mismatch](https://github.com/raju695/LeetCode/tree/main/0645-set-mismatch/) | Easy |
+| [0766-toeplitz-matrix](https://github.com/raju695/LeetCode/tree/main/0766-toeplitz-matrix/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/raju695/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -172,4 +173,8 @@ My LeetCode DSA and SQL practice solutions
 | [1251-average-selling-price](https://github.com/raju695/LeetCode/tree/main/1251-average-selling-price/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/raju695/LeetCode/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/raju695/LeetCode/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0766-toeplitz-matrix](https://github.com/raju695/LeetCode/tree/main/0766-toeplitz-matrix/) | Easy |
 <!---LeetCode Topics End-->
