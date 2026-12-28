@@ -93,6 +93,7 @@ My LeetCode DSA and SQL practice solutions
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0118-pascals-triangle](https://github.com/raju695/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0509-fibonacci-number](https://github.com/raju695/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -106,6 +107,7 @@ My LeetCode DSA and SQL practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/raju695/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
+| [0118-pascals-triangle](https://github.com/raju695/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0136-single-number](https://github.com/raju695/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/raju695/LeetCode/tree/main/0189-rotate-array/) | Medium |
