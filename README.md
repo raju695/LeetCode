@@ -6,17 +6,16 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 40 | 27 | 12 | 1 |
+| 41 | 28 | 12 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 7 days | 31 |
+| 5 days | 7 days | 32 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-09 | 1 |
 | 2026-11-25 | 4 |
 | 2026-11-30 | 1 |
 | 2026-12-03 | 2 |
@@ -30,20 +29,21 @@ My LeetCode DSA and SQL practice solutions
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 16 | 40% |
-| String | 13 | 33% |
-| Bracket Sequences | 9 | 23% |
+| Array | 16 | 39% |
+| String | 14 | 34% |
+| Bracket Sequences | 9 | 22% |
 | Stack | 8 | 20% |
-| Two Pointers | 7 | 18% |
+| Two Pointers | 7 | 17% |
 | Database | 6 | 15% |
 | Dynamic Programming | 6 | 15% |
+| Hash Table | 6 | 15% |
 | Math | 6 | 15% |
-| Hash Table | 5 | 13% |
 | Sorting | 4 | 10% |
 
 ## Topics
@@ -60,23 +60,23 @@ My LeetCode DSA and SQL practice solutions
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Counting](Topics/counting/) | 2 |
+| [Counting](Topics/counting/) | 3 |
 | [Database](Topics/database/) | 7 |
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 7 |
+| [Hash Table](Topics/hash-table/) | 8 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
-| [Sliding Window](Topics/sliding-window/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 8 |
-| [String](Topics/string/) | 13 |
+| [String](Topics/string/) | 14 |
 | [Tree](Topics/tree/) | 1 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
