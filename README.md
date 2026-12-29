@@ -136,6 +136,7 @@ My LeetCode DSA and SQL practice solutions
 | ------- | ------- |
 | [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0645-set-mismatch](https://github.com/raju695/LeetCode/tree/main/0645-set-mismatch/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/raju695/LeetCode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -150,6 +151,7 @@ My LeetCode DSA and SQL practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/raju695/LeetCode/tree/main/0169-majority-element/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/raju695/LeetCode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -158,6 +160,7 @@ My LeetCode DSA and SQL practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/raju695/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/raju695/LeetCode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -180,4 +183,8 @@ My LeetCode DSA and SQL practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0766-toeplitz-matrix](https://github.com/raju695/LeetCode/tree/main/0766-toeplitz-matrix/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/raju695/LeetCode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
