@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T00:16:43.552Z",
+  "updatedAt": "2026-12-29T00:43:09.150Z",
   "problems": [
     {
       "frontendId": "14",
@@ -283,7 +283,7 @@
           "filename": "1876-substrings-of-size-three-with-distinct-characters.java",
           "path": "1876-substrings-of-size-three-with-distinct-characters/1876-substrings-of-size-three-with-distinct-characters.java",
           "sha": "ac4995d1028f5aeac798707205a3331df6603ef7",
-          "lastSyncedAt": "2026-12-29T00:16:43.552Z"
+          "lastSyncedAt": "2026-12-29T00:43:09.150Z"
         }
       ]
     }
