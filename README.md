@@ -6,17 +6,16 @@ My LeetCode DSA and SQL practice solutions
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 41 | 28 | 12 | 1 |
+| 42 | 29 | 12 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 7 days | 32 |
+| 1 days | 7 days | 33 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-25 | 4 |
 | 2026-11-30 | 1 |
 | 2026-12-03 | 2 |
 | 2026-12-08 | 2 |
@@ -30,20 +29,21 @@ My LeetCode DSA and SQL practice solutions
 | 2026-12-27 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-29 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 16 | 39% |
-| String | 14 | 34% |
-| Bracket Sequences | 9 | 22% |
-| Stack | 8 | 20% |
+| Array | 16 | 38% |
+| String | 14 | 33% |
+| Bracket Sequences | 9 | 21% |
+| Stack | 8 | 19% |
 | Two Pointers | 7 | 17% |
-| Database | 6 | 15% |
-| Dynamic Programming | 6 | 15% |
-| Hash Table | 6 | 15% |
-| Math | 6 | 15% |
+| Database | 6 | 14% |
+| Dynamic Programming | 6 | 14% |
+| Hash Table | 6 | 14% |
+| Math | 6 | 14% |
 | Sorting | 4 | 10% |
 
 ## Topics
@@ -65,6 +65,7 @@ My LeetCode DSA and SQL practice solutions
 | [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Math](Topics/math/) | 6 |
